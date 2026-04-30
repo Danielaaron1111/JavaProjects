@@ -89,7 +89,20 @@ public class Main {
             }
         }
 
+        int[] temperatures = {18, 22, 15, 30, 25, 10, 28};
+        for (int i = 0; i < temperatures.length; i++) {
+            System.out.println("Day " + (i + 1) + " : " + temperatures[i]);
 
+        }
+        int max = temperatures[0]; // empieza asumiendo que el primero es el más alto
+        for (int temp : temperatures) {
+            if (temp > max) {
+                max = temp;
+            }
+
+
+        }
+        System.out.println("Max: " + max);
 
     }
 
